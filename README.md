@@ -1,2 +1,5 @@
 # Odin Recipes
-Private repository for The Odin Project foundations HTML project.
+Recipe project for The Odin Project
+
+## Project URL Link
+https://kyaaron.github.io/odin-recipe/
