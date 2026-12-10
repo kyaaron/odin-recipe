@@ -1,2 +1,2 @@
-# odin-recipe
-Private recipe project for The Odin Project
+# Odin Recipes
+Private repository for The Odin Project foundations HTML project.
